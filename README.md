@@ -5,6 +5,8 @@
 Travel Plane is a modern, responsive travel website designed to showcase popular tourist destinations and travel packages. It provides an attractive user interface that allows users to explore destinations, view tour packages, browse a travel gallery, and contact the travel agency.
 
 ---
+## Netlify:  https://travelplane-project.netlify.app
+## Github: https://github.com/sai-supraja48
 
 ## 🚀 Features
 
